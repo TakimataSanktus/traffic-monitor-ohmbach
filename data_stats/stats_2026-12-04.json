@@ -1,0 +1,557 @@
+{
+  "date": "2026-12-04",
+  "totalCount": 2879,
+  "avgSpeed": 50.6,
+  "maxSpeed": 88,
+  "maxSpeedDirection": {
+    "Ankommend": 88,
+    "Gegenverkehr": 88
+  },
+  "speedSum": 145719,
+  "hourlyCounts": [
+    5,
+    1,
+    1,
+    3,
+    22,
+    65,
+    119,
+    177,
+    164,
+    140,
+    167,
+    181,
+    222,
+    230,
+    254,
+    276,
+    249,
+    168,
+    141,
+    107,
+    67,
+    48,
+    46,
+    26
+  ],
+  "hourlySpeedBands": [
+    {
+      "speed1": 0,
+      "speed2": 0,
+      "speed3": 4,
+      "speed4": 1
+    },
+    {
+      "speed1": 0,
+      "speed2": 0,
+      "speed3": 1,
+      "speed4": 0
+    },
+    {
+      "speed1": 0,
+      "speed2": 1,
+      "speed3": 0,
+      "speed4": 0
+    },
+    {
+      "speed1": 0,
+      "speed2": 0,
+      "speed3": 3,
+      "speed4": 0
+    },
+    {
+      "speed1": 0,
+      "speed2": 4,
+      "speed3": 15,
+      "speed4": 3
+    },
+    {
+      "speed1": 2,
+      "speed2": 11,
+      "speed3": 49,
+      "speed4": 3
+    },
+    {
+      "speed1": 5,
+      "speed2": 16,
+      "speed3": 95,
+      "speed4": 3
+    },
+    {
+      "speed1": 3,
+      "speed2": 69,
+      "speed3": 105,
+      "speed4": 0
+    },
+    {
+      "speed1": 2,
+      "speed2": 53,
+      "speed3": 107,
+      "speed4": 2
+    },
+    {
+      "speed1": 1,
+      "speed2": 42,
+      "speed3": 95,
+      "speed4": 2
+    },
+    {
+      "speed1": 1,
+      "speed2": 54,
+      "speed3": 111,
+      "speed4": 1
+    },
+    {
+      "speed1": 3,
+      "speed2": 59,
+      "speed3": 117,
+      "speed4": 2
+    },
+    {
+      "speed1": 3,
+      "speed2": 64,
+      "speed3": 154,
+      "speed4": 1
+    },
+    {
+      "speed1": 4,
+      "speed2": 84,
+      "speed3": 140,
+      "speed4": 2
+    },
+    {
+      "speed1": 2,
+      "speed2": 90,
+      "speed3": 160,
+      "speed4": 2
+    },
+    {
+      "speed1": 8,
+      "speed2": 119,
+      "speed3": 148,
+      "speed4": 1
+    },
+    {
+      "speed1": 3,
+      "speed2": 112,
+      "speed3": 133,
+      "speed4": 1
+    },
+    {
+      "speed1": 4,
+      "speed2": 61,
+      "speed3": 103,
+      "speed4": 0
+    },
+    {
+      "speed1": 1,
+      "speed2": 40,
+      "speed3": 96,
+      "speed4": 4
+    },
+    {
+      "speed1": 5,
+      "speed2": 31,
+      "speed3": 64,
+      "speed4": 7
+    },
+    {
+      "speed1": 1,
+      "speed2": 16,
+      "speed3": 50,
+      "speed4": 0
+    },
+    {
+      "speed1": 0,
+      "speed2": 11,
+      "speed3": 35,
+      "speed4": 2
+    },
+    {
+      "speed1": 0,
+      "speed2": 8,
+      "speed3": 35,
+      "speed4": 3
+    },
+    {
+      "speed1": 0,
+      "speed2": 7,
+      "speed3": 18,
+      "speed4": 1
+    }
+  ],
+  "hourlyDirectionCounts": {
+    "Ankommend": [
+      4,
+      0,
+      0,
+      1,
+      9,
+      11,
+      44,
+      94,
+      80,
+      69,
+      85,
+      98,
+      128,
+      115,
+      146,
+      179,
+      132,
+      104,
+      80,
+      68,
+      38,
+      27,
+      33,
+      17
+    ],
+    "Gegenverkehr": [
+      1,
+      1,
+      1,
+      2,
+      13,
+      54,
+      75,
+      83,
+      84,
+      71,
+      82,
+      83,
+      94,
+      115,
+      108,
+      97,
+      117,
+      64,
+      61,
+      39,
+      29,
+      21,
+      13,
+      9
+    ]
+  },
+  "hourlyDirectionSpeedBands": {
+    "Ankommend": [
+      {
+        "speed1": 0,
+        "speed2": 0,
+        "speed3": 3,
+        "speed4": 1
+      },
+      {
+        "speed1": 0,
+        "speed2": 0,
+        "speed3": 0,
+        "speed4": 0
+      },
+      {
+        "speed1": 0,
+        "speed2": 0,
+        "speed3": 0,
+        "speed4": 0
+      },
+      {
+        "speed1": 0,
+        "speed2": 0,
+        "speed3": 1,
+        "speed4": 0
+      },
+      {
+        "speed1": 0,
+        "speed2": 0,
+        "speed3": 7,
+        "speed4": 2
+      },
+      {
+        "speed1": 1,
+        "speed2": 4,
+        "speed3": 6,
+        "speed4": 0
+      },
+      {
+        "speed1": 3,
+        "speed2": 6,
+        "speed3": 33,
+        "speed4": 2
+      },
+      {
+        "speed1": 2,
+        "speed2": 38,
+        "speed3": 54,
+        "speed4": 0
+      },
+      {
+        "speed1": 2,
+        "speed2": 32,
+        "speed3": 45,
+        "speed4": 1
+      },
+      {
+        "speed1": 1,
+        "speed2": 24,
+        "speed3": 42,
+        "speed4": 2
+      },
+      {
+        "speed1": 1,
+        "speed2": 28,
+        "speed3": 56,
+        "speed4": 0
+      },
+      {
+        "speed1": 1,
+        "speed2": 36,
+        "speed3": 61,
+        "speed4": 0
+      },
+      {
+        "speed1": 2,
+        "speed2": 33,
+        "speed3": 92,
+        "speed4": 1
+      },
+      {
+        "speed1": 2,
+        "speed2": 45,
+        "speed3": 67,
+        "speed4": 1
+      },
+      {
+        "speed1": 1,
+        "speed2": 44,
+        "speed3": 101,
+        "speed4": 0
+      },
+      {
+        "speed1": 5,
+        "speed2": 81,
+        "speed3": 92,
+        "speed4": 1
+      },
+      {
+        "speed1": 2,
+        "speed2": 53,
+        "speed3": 77,
+        "speed4": 0
+      },
+      {
+        "speed1": 3,
+        "speed2": 36,
+        "speed3": 65,
+        "speed4": 0
+      },
+      {
+        "speed1": 1,
+        "speed2": 26,
+        "speed3": 52,
+        "speed4": 1
+      },
+      {
+        "speed1": 4,
+        "speed2": 15,
+        "speed3": 47,
+        "speed4": 2
+      },
+      {
+        "speed1": 1,
+        "speed2": 6,
+        "speed3": 31,
+        "speed4": 0
+      },
+      {
+        "speed1": 0,
+        "speed2": 6,
+        "speed3": 20,
+        "speed4": 1
+      },
+      {
+        "speed1": 0,
+        "speed2": 4,
+        "speed3": 27,
+        "speed4": 2
+      },
+      {
+        "speed1": 0,
+        "speed2": 3,
+        "speed3": 13,
+        "speed4": 1
+      }
+    ],
+    "Gegenverkehr": [
+      {
+        "speed1": 0,
+        "speed2": 0,
+        "speed3": 1,
+        "speed4": 0
+      },
+      {
+        "speed1": 0,
+        "speed2": 0,
+        "speed3": 1,
+        "speed4": 0
+      },
+      {
+        "speed1": 0,
+        "speed2": 1,
+        "speed3": 0,
+        "speed4": 0
+      },
+      {
+        "speed1": 0,
+        "speed2": 0,
+        "speed3": 2,
+        "speed4": 0
+      },
+      {
+        "speed1": 0,
+        "speed2": 4,
+        "speed3": 8,
+        "speed4": 1
+      },
+      {
+        "speed1": 1,
+        "speed2": 7,
+        "speed3": 43,
+        "speed4": 3
+      },
+      {
+        "speed1": 2,
+        "speed2": 10,
+        "speed3": 62,
+        "speed4": 1
+      },
+      {
+        "speed1": 1,
+        "speed2": 31,
+        "speed3": 51,
+        "speed4": 0
+      },
+      {
+        "speed1": 0,
+        "speed2": 21,
+        "speed3": 62,
+        "speed4": 1
+      },
+      {
+        "speed1": 0,
+        "speed2": 18,
+        "speed3": 53,
+        "speed4": 0
+      },
+      {
+        "speed1": 0,
+        "speed2": 26,
+        "speed3": 55,
+        "speed4": 1
+      },
+      {
+        "speed1": 2,
+        "speed2": 23,
+        "speed3": 56,
+        "speed4": 2
+      },
+      {
+        "speed1": 1,
+        "speed2": 31,
+        "speed3": 62,
+        "speed4": 0
+      },
+      {
+        "speed1": 2,
+        "speed2": 39,
+        "speed3": 73,
+        "speed4": 1
+      },
+      {
+        "speed1": 1,
+        "speed2": 46,
+        "speed3": 59,
+        "speed4": 2
+      },
+      {
+        "speed1": 3,
+        "speed2": 38,
+        "speed3": 56,
+        "speed4": 0
+      },
+      {
+        "speed1": 1,
+        "speed2": 59,
+        "speed3": 56,
+        "speed4": 1
+      },
+      {
+        "speed1": 1,
+        "speed2": 25,
+        "speed3": 38,
+        "speed4": 0
+      },
+      {
+        "speed1": 0,
+        "speed2": 14,
+        "speed3": 44,
+        "speed4": 3
+      },
+      {
+        "speed1": 1,
+        "speed2": 16,
+        "speed3": 17,
+        "speed4": 5
+      },
+      {
+        "speed1": 0,
+        "speed2": 10,
+        "speed3": 19,
+        "speed4": 0
+      },
+      {
+        "speed1": 0,
+        "speed2": 5,
+        "speed3": 15,
+        "speed4": 1
+      },
+      {
+        "speed1": 0,
+        "speed2": 4,
+        "speed3": 8,
+        "speed4": 1
+      },
+      {
+        "speed1": 0,
+        "speed2": 4,
+        "speed3": 5,
+        "speed4": 0
+      }
+    ]
+  },
+  "speedBands": {
+    "Ankommend": {
+      "<30": 32,
+      "30-35": 74,
+      "35-40": 82,
+      "40-45": 131,
+      "45-50": 233,
+      "50-55": 533,
+      "55-60": 276,
+      "60-65": 163,
+      "65-70": 20,
+      ">70": 18
+    },
+    "Gegenverkehr": {
+      "<30": 16,
+      "30-35": 22,
+      "35-40": 33,
+      "40-45": 115,
+      "45-50": 262,
+      "50-55": 515,
+      "55-60": 200,
+      "60-65": 107,
+      "65-70": 24,
+      ">70": 23
+    }
+  }
+}
